@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrossMath Puzzle</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CrossMath Puzzle</h1>
+        <p class="instructions">Fill in the empty circles so that each row and column forms a valid equation.</p>
+        
+        <div class="options">
+            <div class="option-group">
+                <label for="grid-size">Grid Size:</label>
+                <select id="grid-size">
+                    <option value="3">3x3</option>
+                    <option value="4">4x4</option>
+                    <option value="5" selected>5x5</option>
+                    <option value="6">6x6</option>
+                    <option value="7">7x7</option>
+                </select>
+            </div>
+            
+            <div class="option-group">
+                <label for="difficulty">Difficulty:</label>
+                <select id="difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+            
+            <button id="new-puzzle-btn" class="btn btn-success">New Puzzle</button>
+            <button id="theme-toggle" class="btn btn-theme"><i class="fas fa-moon"></i></button>
+        </div>
+        
+        <div class="stats">
+            <div class="stat">
+                <i class="fas fa-clock"></i>
+                <span id="time">Time: 00:00</span>
+            </div>
+            <div class="stat">
+                <i class="fas fa-hand-pointer"></i>
+                <span id="moves">Moves: 0</span>
+            </div>
+            <div class="stat">
+                <i class="fas fa-star"></i>
+                <span id="score">Score: 0</span>
+            </div>
+            <div class="stat">
+                <i class="fas fa-trophy"></i>
+                <span id="high-score">High Score: 0</span>
+            </div>
+        </div>
+        
+        <div class="grid-container">
+            <div id="puzzle-grid" class="puzzle-grid"></div>
+        </div>
+        
+        <div class="controls">
+            <button id="check-solution-btn" class="btn btn-info">Check Solution</button>
+            <button id="show-solution-btn" class="btn btn-warning">Show Solution</button>
+            <button id="hint-btn" class="btn btn-info">Hint</button>
+        </div>
+        
+        <div class="scoring-info">
+            <h3>Scoring System</h3>
+            <p>Time Bonus: Faster completion = Higher score</p>
+            <p>Move Bonus: Fewer moves = Higher score</p>
+            <p>Difficulty Multiplier: Easy (1x), Medium (1.5x), Hard (2x)</p>
+            <p>Grid Bonus: 3x3(100), 4x4(200), 5x5(300), 6x6(400), 7x7(500)</p>
+        </div>
+        
+        <div id="status-bar" class="status-bar">Ready</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
